@@ -1,0 +1,146 @@
+{
+  "description": "Exemplo de backup do FinTrack - importe este arquivo em Configurações > Restaurar Backup para ter dados de teste",
+  "transactions": [
+    {
+      "id": "1701345600000",
+      "type": "income",
+      "description": "Salário",
+      "amount": 3500,
+      "categoryId": "salario",
+      "date": "2024-01-05",
+      "notes": "Salário mensal"
+    },
+    {
+      "id": "1701432000000",
+      "type": "expense",
+      "description": "Supermercado",
+      "amount": 287.50,
+      "categoryId": "alimentacao",
+      "date": "2024-01-08",
+      "notes": "Compras mensais"
+    },
+    {
+      "id": "1701518400000",
+      "type": "expense",
+      "description": "Uber",
+      "amount": 45.00,
+      "categoryId": "transporte",
+      "date": "2024-01-10",
+      "notes": ""
+    },
+    {
+      "id": "1701604800000",
+      "type": "expense",
+      "description": "Netflix",
+      "amount": 29.90,
+      "categoryId": "lazer",
+      "date": "2024-01-12",
+      "notes": "Plano premium"
+    },
+    {
+      "id": "1701691200000",
+      "type": "expense",
+      "description": "Farmácia",
+      "amount": 156.80,
+      "categoryId": "saude",
+      "date": "2024-01-14",
+      "notes": "Medicamentos"
+    },
+    {
+      "id": "1701777600000",
+      "type": "expense",
+      "description": "Almoço",
+      "amount": 67.50,
+      "categoryId": "alimentacao",
+      "date": "2024-01-16",
+      "notes": "Restaurante"
+    },
+    {
+      "id": "1701864000000",
+      "type": "expense",
+      "description": "Roupa",
+      "amount": 189.90,
+      "categoryId": "vestuario",
+      "date": "2024-01-18",
+      "notes": "Compra em loja"
+    },
+    {
+      "id": "1701950400000",
+      "type": "income",
+      "description": "Freelance",
+      "amount": 850,
+      "categoryId": "freelance",
+      "date": "2024-01-20",
+      "notes": "Projeto web"
+    },
+    {
+      "id": "1702036800000",
+      "type": "expense",
+      "description": "Aluguel",
+      "amount": 1200,
+      "categoryId": "moradia",
+      "date": "2024-01-22",
+      "notes": "Aluguel do mês"
+    },
+    {
+      "id": "1702123200000",
+      "type": "expense",
+      "description": "Curso Online",
+      "amount": 299.00,
+      "categoryId": "educacao",
+      "date": "2024-01-25",
+      "notes": "Python avançado"
+    }
+  ],
+  "budgets": [
+    {
+      "id": "budget-1",
+      "categoryId": "alimentacao",
+      "limit": 500
+    },
+    {
+      "id": "budget-2",
+      "categoryId": "transporte",
+      "limit": 200
+    },
+    {
+      "id": "budget-3",
+      "categoryId": "lazer",
+      "limit": 300
+    },
+    {
+      "id": "budget-4",
+      "categoryId": "saude",
+      "limit": 250
+    }
+  ],
+  "goals": [
+    {
+      "id": "goal-1",
+      "name": "iPhone 15",
+      "emoji": "📱",
+      "targetAmount": 4500,
+      "savedAmount": 1200,
+      "deadline": "2024-06-30",
+      "notes": "Novo celular"
+    },
+    {
+      "id": "goal-2",
+      "name": "Férias em Fernando de Noronha",
+      "emoji": "✈️",
+      "targetAmount": 8000,
+      "savedAmount": 2500,
+      "deadline": "2024-12-20",
+      "notes": "Viagem dos sonhos"
+    },
+    {
+      "id": "goal-3",
+      "name": "Computador novo",
+      "emoji": "💻",
+      "targetAmount": 5000,
+      "savedAmount": 800,
+      "deadline": "2024-08-31",
+      "notes": "Para trabalho e desenvolvimento"
+    }
+  ]
+}
